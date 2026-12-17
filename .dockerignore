@@ -1,0 +1,41 @@
+# Controle de versao
+.git
+.gitignore
+
+# Ambiente virtual
+.venv
+venv/
+
+# Cache Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Variaveis confidenciais
+.env
+.env.*
+!.env.example
+
+# Banco de dados local
+**/*.sqlite3
+**/*.sqlite3-*
+
+# Arquivos estaticos coletados
+staticfiles/
+
+# Dados persistentes
+data/
+
+# Arquivos temporarios
+**/*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editores
+.vscode/
+.idea/
+
+# Chaves privadas
+**/*.pem
+**/*.key
